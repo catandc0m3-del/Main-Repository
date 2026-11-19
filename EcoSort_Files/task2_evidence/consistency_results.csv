@@ -1,0 +1,7 @@
+true_class,file,repeats,same_label_every_run,label,confidence,confidence_spread,torchscript_same_label,max_prob_diff_vs_eager
+cardboard,cardboard100.jpg,5,True,cardboard,0.9448,0.0,True,0.0
+glass,glass101.jpg,5,True,glass,1.0,0.0,True,0.0
+metal,metal100.jpg,5,True,metal,0.9606,0.0,True,0.0
+paper,paper1.jpg,5,True,paper,0.9998,0.0,True,0.0
+plastic,plastic10.jpg,5,True,plastic,0.8975,0.0,True,0.0
+trash,trash1.jpg,5,True,trash,0.9735,0.0,True,0.0

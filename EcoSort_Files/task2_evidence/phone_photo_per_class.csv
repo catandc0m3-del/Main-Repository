@@ -1,0 +1,7 @@
+true,photos,correct,unsure,avg_confidence,accuracy,wrong_but_confident
+cardboard,12.0,9.0,1.0,0.929,0.75,3
+glass,19.0,1.0,4.0,0.752,0.053,14
+metal,19.0,6.0,6.0,0.765,0.316,8
+plastic,19.0,11.0,1.0,0.908,0.579,7
+trash,8.0,0.0,2.0,0.784,0.0,6
+ALL,77.0,27.0,14.0,0.825,0.351,38

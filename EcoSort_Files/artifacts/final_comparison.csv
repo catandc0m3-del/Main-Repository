@@ -1,0 +1,4 @@
+Experiment,Train images,Best val accuracy
+A - Feature extraction,2024,0.817
+B - Fine-tuning,2024,0.879
+C - Fine-tuning + synthetic,2075,0.885

@@ -1,0 +1,4 @@
+Model,Task,Params (M),Avg latency (ms)
+ResNet18,Classification,11.69,27.0
+MobileNetV2,Classification,3.5,22.0
+YOLOv8n,Detection,3.16,82.2

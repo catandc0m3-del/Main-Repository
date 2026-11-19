@@ -1,0 +1,7 @@
+true,pred,confidence,shown_as
+cardboard,cardboard,0.945,cardboard
+glass,glass,1.0,glass
+metal,metal,0.961,metal
+paper,paper,1.0,paper
+plastic,plastic,0.898,plastic
+trash,trash,0.974,trash

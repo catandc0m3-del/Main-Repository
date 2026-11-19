@@ -1,0 +1,18 @@
+{
+  "base_model": "stable-diffusion-v1-5",
+  "lora_scale": 0.85,
+  "seeds": {
+    "cardboard": 42,
+    "glass": 43,
+    "metal": 44,
+    "paper": 45,
+    "plastic": 46,
+    "trash": 47
+  },
+  "prompt_template": "a ecosort studio product photo of one {item}, full object visible, centered on a plain white background, sharp focus, realistic photography",
+  "negative_prompt": "multiple items, clutter, busy background, text, logo, watermark, hands, people, room, outdoors, cartoon, illustration, CGI, low quality, blurry, distorted, stretched, partial, cropped",
+  "num_inference_steps": 25,
+  "guidance_scale": 7.0,
+  "height": 512,
+  "width": 512
+}

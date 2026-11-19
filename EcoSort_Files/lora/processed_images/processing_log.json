@@ -1,0 +1,515 @@
+{
+  "time": "2026-10-30T11:13:45",
+  "images": [
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_01.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 117.3
+    },
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_04.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 102.5
+    },
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_05.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 85.3
+    },
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_07.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 96.1
+    },
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_08.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 106.7
+    },
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_11.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 106.2
+    },
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_12.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 103.9
+    },
+    {
+      "class": "cardboard",
+      "file": "cardboard_gen_13.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 121.0
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_01.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 104.6
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_02.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 129.5
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_04.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 101.1
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_06.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 149.9
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_08.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 131.5
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_09.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 95.8
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_11.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 140.1
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_12.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 124.3
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_13.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 145.1
+    },
+    {
+      "class": "glass",
+      "file": "glass_gen_15.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 108.6
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_01.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 116.5
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_03.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 110.2
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_05.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 99.0
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_06.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 120.4
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_07.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 97.1
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_08.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 116.9
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_09.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 135.9
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_11.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 123.1
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_12.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 135.8
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_13.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 141.4
+    },
+    {
+      "class": "metal",
+      "file": "metal_gen_14.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 111.4
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_01.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 132.1
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_02.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 124.4
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_04.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 97.8
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_05.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 112.3
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_06.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 145.3
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_08.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 122.3
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_09.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 120.0
+    },
+    {
+      "class": "paper",
+      "file": "paper_gen_10.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 119.6
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_01.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 149.3
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_02.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 126.0
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_03.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 99.5
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_04.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 107.5
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_06.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 121.6
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_07.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 95.3
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_08.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 124.4
+    },
+    {
+      "class": "plastic",
+      "file": "plastic_gen_13.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 149.1
+    },
+    {
+      "class": "trash",
+      "file": "trash_gen_03.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 149.3
+    },
+    {
+      "class": "trash",
+      "file": "trash_gen_06.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 118.7
+    },
+    {
+      "class": "trash",
+      "file": "trash_gen_07.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 120.1
+    },
+    {
+      "class": "trash",
+      "file": "trash_gen_08.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 99.5
+    },
+    {
+      "class": "trash",
+      "file": "trash_gen_09.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 134.5
+    },
+    {
+      "class": "trash",
+      "file": "trash_gen_13.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "white_bg": false,
+      "mean_brightness": 120.2
+    }
+  ]
+}

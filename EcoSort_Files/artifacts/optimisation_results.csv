@@ -1,0 +1,4 @@
+,mean_ms,median_ms,p95_ms,accuracy
+Baseline FP32,163.86,157.58,187.97,0.879
+Dynamic INT8,179.12,167.77,213.23,0.877
+TorchScript,151.69,149.46,175.85,0.879

@@ -1,0 +1,9 @@
+input,type,true,pred,confidence,app_shows
+plastic463.jpg,low-confidence real,plastic,plastic,0.415,Unsure
+glass57.jpg,low-confidence real,glass,glass,0.416,Unsure
+metal112.jpg,low-confidence real,metal,metal,0.429,Unsure
+plastic369.jpg,low-confidence real,plastic,metal,0.441,Unsure
+plastic188.jpg,low-confidence real,plastic,metal,0.443,Unsure
+plain grey,non-waste,-,glass,0.288,Unsure
+plain white,non-waste,-,glass,0.329,Unsure
+random noise,non-waste,-,metal,0.479,Unsure
